@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý Đổi Trả Hàng</title>
+    <link rel="stylesheet" href="doitra.css" />
+  </head>
+  <body>
+    <h1>Quản lý Đổi Trả Hàng</h1>
+
+    <form id="doiTraForm">
+      <label>Mã hàng:</label>
+      <input type="text" id="maHang" required />
+
+      <label>Tên hàng:</label>
+      <input type="text" id="tenHang" required />
+
+      <label>Số lượng đổi trả:</label>
+      <input type="number" id="soLuong" min="1" required />
+
+      <label>Lý do đổi trả:</label>
+      <input type="text" id="lyDo" required />
+
+      <label>Ngày đổi trả:</label>
+      <input type="date" id="ngayDoiTra" required />
+
+      <button type="submit">Thêm vào danh sách</button>
+    </form>
+
+    <table id="doiTraTable">
+      <thead>
+        <tr>
+          <th>Mã hàng</th>
+          <th>Tên hàng</th>
+          <th>Số lượng</th>
+          <th>Lý do</th>
+          <th>Ngày đổi trả</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="total">
+      Tổng số lượng đổi trả: <span id="tongSoLuong">0</span>
+    </div>
+
+    <script src="doitra.js"></script>
+  </body>
+</html>

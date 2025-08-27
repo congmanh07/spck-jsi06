@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý Luân chuyển</title>
+    <link rel="stylesheet" href="luanchuyen.css" />
+  </head>
+  <body>
+    <h1>Quản lý Luân chuyển Kho</h1>
+
+    <form id="luanChuyenForm">
+      <label>Tên sản phẩm:</label>
+      <input type="text" id="tenSanPham" required />
+
+      <label>Vị trí hiện tại:</label>
+      <input type="text" id="viTriCu" required />
+
+      <label>Chuyển đến vị trí:</label>
+      <input type="text" id="viTriMoi" required />
+
+      <label>Số lượng chuyển:</label>
+      <input type="number" id="soLuong" min="1" required />
+
+      <button type="submit">Thêm vào danh sách</button>
+    </form>
+
+    <table id="luanChuyenTable">
+      <thead>
+        <tr>
+          <th>Tên sản phẩm</th>
+          <th>Vị trí cũ</th>
+          <th>Vị trí mới</th>
+          <th>Số lượng</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="total">
+      Tổng số lượng luân chuyển: <span id="tongSoLuong">0</span>
+    </div>
+
+    <script src="js/luanchuyen.js"></script>
+  </body>
+</html>

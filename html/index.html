@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AMINO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50">
+    <header>
+      <!-- Navbar -->
+      <nav class="bg-white px-6 py-4 shadow-md">
+        <div
+          class="max-w-7xl mx-auto flex justify-between items-center"
+          style="height: 30px"
+        >
+
+          <!-- Menu Center -->
+          <div class="flex items-center space-x-10 text-gray-800 font-medium">
+            <a href="#" class="hover:text-orange-500">Trang chủ</a>
+            <a href="#" class="hover:text-orange-500">Giới thiệu</a>
+
+            <!-- Dropdown -->
+            <div class="relative group">
+              <button class="hover:text-orange-500 flex items-center gap-1">
+                Dịch vụ <span class="text-xs">▼</span>
+              </button>
+              <div
+                class="absolute left-0 mt-2 hidden group-hover:block bg-white shadow-lg rounded-lg w-40 border z-50"
+              >
+                <a href="#" class="block px-4 py-2 hover:bg-orange-100"
+                  >Quốc tế
+                </a>
+                <a href="#" class="block px-4 py-2 hover:bg-orange-100"
+                  >Nội địa</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Hotline + CTA -->
+          <div class="flex items-center space-x-4">
+            <!-- Phone -->
+            <div class="flex items-center space-x-2 text-black font-semibold">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5 text-orange-500"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M3 5a2 2 0 012-2h3.28a1 1 0 01.95.68l1.14 3.43a1 1 0 01-.26 1.09l-2.12 2.12a16.02 16.02 0 006.36 6.36l2.12-2.12a1 1 0 011.09-.26l3.43 1.14a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.16 21 3 14.84 3 7V5z"
+                />
+              </svg>
+              <span>090 905 3682</span>
+            </div>
+
+            <!-- Contact Button -->
+            <a
+              href="#"
+              class="bg-gradient-to-r from-orange-500 to-yellow-400 text-white px-5 py-2 rounded-lg font-semibold shadow-md hover:opacity-90 transition"
+            >
+              Liên hệ
+            </a>
+            <a
+              href="#"
+              class="bg-gradient-to-r from-orange-500 to-yellow-400 text-white px-5 py-2 rounded-lg font-semibold shadow-md hover:opacity-90 transition"
+              onclick="window.location='register.html'"
+            >
+              Đăng kí
+            </a>
+            <a
+              href="#"
+              class="bg-gradient-to-r from-orange-500 to-yellow-400 text-white px-5 py-2 rounded-lg font-semibold shadow-md hover:opacity-90 transition"
+              onclick="window.location='login.html'"
+            >
+              Đăng nhập
+            </a>
+            </p>
+          </div>
+          
+        </div>
+      </nav>
+    </header>
+    <img
+      src="https://amilo.vn/wp-content/uploads/2024/12/Cong-nghe-hien-dai-giup-Amilo-4-1536x864.jpg"
+      alt=""
+      style="
+        height: 600px;
+        margin-left: 15%;
+        margin-right: 9%;
+        margin-top: 50px;
+      "
+    />
+    <!-- Start Section -->
+    <section class="bg-white py-20">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+          Giải pháp tốt nhất cho doanh nghiệp của bạn
+        </h2>
+        <p class="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">
+          Chúng tôi cung cấp các dịch vụ giúp bạn tăng trưởng nhanh chóng,
+          chuyên nghiệp và hiệu quả.
+        
+      </div>
+    </section>
+    <footer class="bg-black text-white py-10 px-4 rounded-t-3xl">
+      <div class="max-w-7xl mx-auto">
+        <div
+          class="flex flex-col md:flex-row justify-between items-center md:items-start mb-6"
+        >
+          <!-- Logo & Social -->
+          <div class="text-center md:text-left mb-6 md:mb-0">
+            <h2 class="text-3xl font-bold text-orange-500 mb-4">AMINO</h2>
+            <div class="flex justify-center md:justify-start gap-4 text-xl">
+              <a href="#" class="hover:text-orange-400"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="hover:text-orange-400"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="hover:text-orange-400"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Chính sách -->
+          <div class="flex flex-col md:flex-row gap-6 text-sm font-medium">
+            <a href="#" class="hover:underline">Điều Khoản Sử Dụng</a>
+            <a href="#" class="hover:underline">Chính Sách Bảo Mật</a>
+          </div>
+        </div>
+
+        <hr class="border-orange-500 mb-6" />
+
+        <!-- Thông tin liên hệ -->
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm"
+        >
+          <div>
+            <h3 class="font-bold text-white mb-2">Việt Nam</h3>
+            <p>VP: 46 Vũ Tông Phan, P. An Phú, TP. Thủ Đức, TP. Hồ Chí Minh</p>
+            <p>
+              Kho: 350 QL1A, P. Bình Hưng Hòa B, Q. Bình Tân, TP. Hồ Chí Minh
+            </p>
+            <p class="mt-2">+84 90 270 23 45</p>
+            <p>contact.vn@amino.co</p>
+          </div>
+
+          <div>
+            <h3 class="font-bold text-white mb-2">Singapore</h3>
+            <p>16 Shaw Road, #3-11 Singapore 238874</p>
+            <p class="mt-2">+65 9001 9941</p>
+            <p>contact.sg@amino.co</p>
+          </div>
+
+          <div>
+            <h3 class="font-bold text-white mb-2">Malaysia</h3>
+            <p>2F Jalan 215, Seksyen 51 46050 Petaling Jaya, Selangor</p>
+            <p class="mt-2">+60 16 639 2220</p>
+            <p>contact.my@amino.co</p>
+          </div>
+
+          <div>
+            <h3 class="font-bold text-white mb-2">Thailand</h3>
+            <p>450/2 Bunyashsathit, Rama 3, Bang Kho Laem, Bangkok 10120</p>
+            <p class="mt-2">(+60) 12 525 5019</p>
+            <p>contact.th@amino.co</p>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="mt-6 text-center text-xs text-gray-400">
+          AMINO International © 2023, All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="home.js"></script>
+  </body>
+</html>

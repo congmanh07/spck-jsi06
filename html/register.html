@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng ký</title>
+    <link rel="stylesheet" href="index.html" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 py-12">
+    <div class="max-w-3xl mx-auto bg-white p-8 rounded-lg shadow-md">
+      <h2 class="text-2xl font-semibold text-gray-800 mb-6">Bắt đầu ngay</h2>
+
+      <form id="registerForm" class="space-y-6">
+        <!-- Các trường input -->
+        <div class="grid md:grid-cols-2 gap-4">
+          <input
+            id="fullName"
+            type="text"
+            placeholder="Họ Tên"
+            class="input-style"
+          />
+          <input
+            id="company"
+            type="text"
+            placeholder="Tên doanh nghiệp"
+            class="input-style"
+          />
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-4">
+          <input
+            id="email"
+            type="email"
+            placeholder="Email"
+            class="input-style"
+          />
+          <input
+            id="phone"
+            type="text"
+            placeholder="Số điện thoại"
+            value="+84 "
+            class="input-style"
+          />
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-4">
+          <select id="country" class="input-style">
+            <option value="">Chọn quốc gia</option>
+            <option>Anh</option>
+            <option>Ấn Độ</option>
+            <option>Ba Lan</option>
+            <option>Bồ Đào Nha</option>
+            <option>Campuchia</option>
+            <option>Các Tiểu Vương Quốc Ả-rập Thống Nhất</option>
+            <option>Đức</option>
+            <option>Hoa Kỳ</option>
+            <option>Hàn Quốc</option>
+            <option>Lào</option>
+            <option>Liên Bang Nga</option>
+            <option>Myanma</option>
+            <option>Nhật Bản</option>
+            <option>Pháp</option>
+            <option>Phi-lip-pin</option>
+            <option>Trung Quốc</option>
+            <option>Úc</option>
+            <option>Việt Nam</option>
+            <option>Ý</option>
+          </select>
+          <select id="language" class="input-style">
+            <option value="">Chọn ngôn ngữ</option>
+            <option>Tiếng Việt</option>
+            <option>English</option>
+          </select>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-4">
+          <select id="size" class="input-style">
+            <option value="">Chọn quy mô</option>
+            <option>1 - 5 nhân viên</option>
+            <option>5 - 20 nhân viên</option>
+            <option>20 - 50 nhân viên</option>
+            <option>50 - 250 nhân viên</option>
+            <option>>250 nhân viên</option>
+          </select>
+          <select id="purpose" class="input-style">
+            <option value="">Chọn mục đích</option>
+            <option>Sử dụng cho công ty của tôi</option>
+            <option>Tôi là giảng viên</option>
+            <option>Tôi là sinh viên</option>
+            <option>Dùng thử cá nhân</option>
+          </select>
+        </div>
+
+        <!-- Điều khoản -->
+        <p class="text-sm text-gray-600 mt-2">
+          Bằng cách nhấp vào <strong>Bắt đầu ngay</strong>, bạn đồng ý với
+          <a href="#" class="text-teal-600 underline hover:text-teal-800"
+            >Thỏa thuận đăng ký</a
+          >
+          và
+          <a href="#" class="text-teal-600 underline hover:text-teal-800"
+            >Chính sách Quyền riêng tư của chúng tôi</a
+          >.
+        </p>
+
+        <!-- Nút bấm -->
+        <div class="flex justify-center">
+          <button
+            type="submit"
+            id="startBtn"
+            class="bg-orange-500 hover:bg-orange-600 text-white text-lg px-8 py-3 rounded-lg shadow-md transition"
+            href="http://127.0.0.1:5500/html/index.html"
+            onclick="window.location='/html/home.html'"
+          >
+            Bắt đầu ngay
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <script>
+      document
+        .getElementById("registerForm")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+          // Bạn có thể thêm kiểm tra mật khẩu khớp ở đây
+          alert("Đăng ký thành công!");
+        });
+    </script>
+  </body>
+</html>

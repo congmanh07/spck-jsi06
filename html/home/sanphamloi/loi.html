@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý Sản phẩm Lỗi</title>
+    <link rel="stylesheet" href="loi.css" />
+  </head>
+  <body>
+    <h1>Quản lý Sản phẩm Lỗi</h1>
+
+    <form id="loiForm">
+      <label>Mã sản phẩm:</label>
+      <input type="text" id="maSP" required />
+
+      <label>Tên sản phẩm:</label>
+      <input type="text" id="tenSP" required />
+
+      <label>Số lượng lỗi:</label>
+      <input type="number" id="soLuong" min="1" required />
+
+      <label>Lý do lỗi:</label>
+      <input type="text" id="lyDo" required />
+
+      <button type="submit">Thêm sản phẩm lỗi</button>
+    </form>
+
+    <h2>Danh sách sản phẩm lỗi</h2>
+    <table id="loiTable">
+      <thead>
+        <tr>
+          <th>Mã SP</th>
+          <th>Tên SP</th>
+          <th>Số lượng lỗi</th>
+          <th>Lý do</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <script src="loi.js"></script>
+  </body>
+</html>

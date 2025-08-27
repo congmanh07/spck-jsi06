@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý Nhập Kho</title>
+    <link rel="stylesheet" href="nhapkho.css" />
+  </head>
+  <body>
+    <h1>Quản lý Nhập Kho</h1>
+
+    <form id="nhapKhoForm">
+      <label>Mã hàng:</label>
+      <input type="text" id="maHang" required />
+
+      <label>Tên hàng:</label>
+      <input type="text" id="tenHang" required />
+
+      <label>Số lượng nhập:</label>
+      <input type="number" id="soLuong" min="1" required />
+
+      <label>Ngày nhập:</label>
+      <input type="date" id="ngayNhap" required />
+
+      <button type="submit">Thêm vào danh sách</button>
+    </form>
+
+    <table id="nhapKhoTable">
+      <thead>
+        <tr>
+          <th>Mã hàng</th>
+          <th>Tên hàng</th>
+          <th>Số lượng</th>
+          <th>Ngày nhập</th>
+          <th>Hành động</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="total">Tổng số lượng nhập: <span id="tongSoLuong">0</span></div>
+
+    <script src="js/nhapkho.js"></script>
+  </body>
+</html>
